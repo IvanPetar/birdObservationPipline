@@ -1,0 +1,10 @@
+audio_id,filename,status,top_scientific_name,top_common_name,top_confidence,api_url
+12abda10-fcee-403d-914d-918148954219,XC1006660 - Common Blackbird - Turdus merula.mp3,ok,Apus apus,Common Swift,0.9894412755966187,https://aves.regoch.net/api/classify
+3c9b5022-5cd5-4cd0-834a-5692ca35a281,XC979273 - European Robin - Erithacus rubecula.mp3,error,,,,https://aves.regoch.net/api/classify
+cedafa4f-10d7-4025-b457-c6aea79d8de4,XC993501 - Great Tit - Parus major.wav,error,,,,https://aves.regoch.net/api/classify
+12abda10-fcee-403d-914d-918148954219,XC1006660 - Common Blackbird - Turdus merula.mp3,ok,Apus apus,Common Swift,0.9894412755966187,https://aves.regoch.net/api/classify
+3c9b5022-5cd5-4cd0-834a-5692ca35a281,XC979273 - European Robin - Erithacus rubecula.mp3,error,,,,https://aves.regoch.net/api/classify
+cedafa4f-10d7-4025-b457-c6aea79d8de4,XC993501 - Great Tit - Parus major.wav,error,,,,https://aves.regoch.net/api/classify
+f7c1f2f9-f0a2-4289-a889-d93e79c0bfa9,XC1006660 - Common Blackbird - Turdus merula.mp3,ok,Apus apus,Common Swift,0.9894412755966187,https://aves.regoch.net/api/classify
+0ab479b8-3a08-4724-8eb4-bcbb9f57f431,XC979273 - European Robin - Erithacus rubecula.mp3,error,,,,https://aves.regoch.net/api/classify
+10a7a9c6-c4ab-4f67-baa0-0df012f433db,XC993501 - Great Tit - Parus major.wav,error,,,,https://aves.regoch.net/api/classify

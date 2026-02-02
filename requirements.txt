@@ -1,0 +1,7 @@
+pymongo
+minio
+kafka-python
+requests
+pandas
+python-dotenv
+rapidfuzz
